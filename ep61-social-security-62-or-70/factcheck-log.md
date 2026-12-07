@@ -139,7 +139,7 @@ A9 (suspension at FRA), D4/D5 (SSA 2004 study; Academy's "past reforms spared th
 claim surge and later fall: press only), F3 (CRR headline experiment, intentions only), F4, F5, G3, H2.
 
 ## Corrections applied to source
-- RACE DATE (caught by the blind critic, 2026-11-26): race.mjs first assumed she turned 62 in January 2026, while the
+- RACE DATE (caught by the blind critic, 2026-11-26): our race calculation first assumed she turned 62 in January 2026, while the
   script says "turning sixty-two this winter" (January 2027). Re-run: full checks before the cut 6.75 → 5.75 years;
   break-even with the cut 82.9 → 82.4; the shift "about two and a half years" → "about two years" (s01_cold.d,
   x03_race.e/f, x05_decide.b/e, the board, the thumbnail, the description).

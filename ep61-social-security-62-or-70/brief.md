@@ -17,7 +17,7 @@ runs out" worry is common (it is the search phrase: YouTube autocomplete lists "
 
 ## Our reading (said as such)
 - A same-share cut on every check is the simplest reading of the 78%, not a rule. On SSA's $2,000 example it moves the
-  62-vs-70 break-even from about 80.4 to about 82.4 (race.mjs, K rows; she turns 62 in January 2027).
+  62-vs-70 break-even from about 80.4 to about 82.4 (our race calculation, K rows; she turns 62 in January 2027).
 
 ## Not settled / not on air
 - Whether any future law would protect or cut current retirees; whether early claimers would be treated differently.
