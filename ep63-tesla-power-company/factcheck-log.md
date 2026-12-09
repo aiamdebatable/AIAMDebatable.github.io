@@ -15,7 +15,7 @@ files; this log carries the verdict per row. Compiled 2026-12-05._
 
 **Verification status:** adversarial-pass
 
-**Totals:** 334 rows · 256 CONFIRMED · 24 CORRECTED · 25 APPROXIMATE · 29 UNRESOLVED.
+**Totals:** 340 rows · 262 CONFIRMED · 24 CORRECTED · 25 APPROXIMATE · 29 UNRESOLVED.
 No script yet: the rows are the evidence base. When the script is written, each line cites its row id, and a row that
 reaches the screen is re-read at the primary if it rests on a company page or a secondary only (marked in its note).
 
