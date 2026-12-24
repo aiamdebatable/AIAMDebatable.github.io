@@ -122,6 +122,7 @@ _The verbatim spoken track, in running order. Generated from the spine by `node 
 **Walt:** And what the fee buys. The fraud protection is real, but we found no public count of who covers fraud on credit cards, or of what his interest-free weeks cost the bank.
 
 ## The verdict
+**Mara:** I'll lay out both cases fairly. The verdict isn't mine to give — it's yours.
 **Mara:** I won't name a winner. Here's what's settled, where the record leans, and the dial.
 **Mara:** Settled: his card costs the shop more than hers, and today the shop has to take it. At the big banks, most of that fee comes back as rewards. And the people carrying a balance pay nearly all the interest.
 **Mara:** Where the record leans: every study we read points the same way. People without his kind of card help pay for his points.

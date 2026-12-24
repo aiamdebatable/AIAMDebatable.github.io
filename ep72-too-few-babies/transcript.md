@@ -120,6 +120,7 @@ _The verbatim spoken track, in running order. Generated from the spine by `node 
 **Raj:** And how much of South Korea's jump is policy. Nobody we read has tested it, and its October count is due later this month.
 
 ## The verdict
+**Lena:** I'll lay out both cases fairly. The verdict isn't mine to give — it's yours.
 **Lena:** No winner today. First what the record settles, then which way it leans, then your dial.
 **Lena:** Settled: the birth rate is at a record low, and people are having kids later. No study we found pins it on one cause. And cash moves births a little, often just sooner, but it hasn't brought any country in our research back to replacement.
 **Lena:** Where it leans: no on buying back two point one, and no on 'bonuses do nothing'. Both camps' own sources say money at a realistic scale won't restore replacement.
