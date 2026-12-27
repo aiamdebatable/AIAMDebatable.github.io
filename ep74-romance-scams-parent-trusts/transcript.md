@@ -120,14 +120,14 @@ _The verbatim spoken track of the final cut, in running order. Built from that c
 **Nia:** On short pauses, the two sides agree on a lot. So did Congress, on an optional one for mutual funds. What we couldn't find is what those pauses save.
 **Nia:** On the loss, federal law mostly leaves it with her. Britain's rule puts it on the banks, up to a cap, for people who claim and qualify.
 
-## Your dial
+### Your dial
 **Nia:** So here's the dial. How far should anyone go to stop a parent's own payment? The first setting is her call, and your company. One expert told the Senate that programs shouldn't automatically assign help to a relative. The cost: in those interviews, the warnings didn't land.
 **Nia:** Next, a pause and a phone call: weeks, unless a regulator or a court extends it. The cost: the firm can decline, and a real payment can get stuck.
 **Nia:** Then, the bank answers for it, the way Britain does. The cost: a cap on what comes back, nothing for money sent abroad, and about half of victims, in one survey, not trying to claim.
 **Nia:** And last, a judge decides for her. That's the law's last resort, and neither side argued for it. The cost: it can take away her say.
 **Nia:** Set that dial for your mother. Now set it for yourself, at seventy-two, with children who don't like who you're seeing.
 
-## Lucas's close
+## The close
 **Lucas:** Alright, that's the episode. I came in thinking somebody at the bank could just say no. Some of them can hold it, if their state lets them. Mostly, it's their choice.
 **Lucas:** Being right about him doesn't get her son into her accounts. A bank can ask, a firm can pause, a judge can shut him out. The rest of it runs through her.
 **Lucas:** And the money's important, but it's not even the worst part. The worst part is finding out it's all been a lie.
