@@ -632,7 +632,7 @@ under both (C1, D11). The adult child is the viewer's seat.
     appeals rulings found go the bank's way (E5, F14, F16), but a state appeals court (Kansas, Dec 2026) revived a
     customer's claim (F11); never "no appeals court has ruled" (E trap 3), and no longer "every court sides with the
     bank".
-33. Regulation E does not cover wires (E8, E trap 4). Zelle: "$18.3 million eligible", never "reimbursed"; the 25,061 is
+33. Regulation E does not cover wires (E8, E trap 4). Zelle: the $18.3 million is worded two ways in the Senate report ("eligible" and "reimbursed"), so it is not used on air; the 25,061 is
     2020 only (E14, E15, E trap 5).
 34. UK 89% is of money in reimbursable claims; over all confirmed APP fraud it is 65% (evaluation) or 61% (UK Finance)
     (E16, E17, E22, E26, E trap 6). £73 million is the fall, not the baseline (E21, E trap 7). The cap is still £85,000
