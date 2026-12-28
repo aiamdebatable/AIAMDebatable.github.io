@@ -1,5 +1,7 @@
 # ep33 — transcript · "Weight-Loss Drug Coverage: Should Your Health Plan Pay, and for Whom?"
 
+> **Correction (2026-12-28).** One line below says tirzepatide "is approved for diabetes, for weight, and for moderate-to-severe sleep apnea with obesity." That list left one use out. Mounjaro, the brand of tirzepatide sold for diabetes, is also approved to lower the risk of a heart attack, a stroke or a death from a cardiovascular cause in adults with type 2 diabetes who are at high risk of them. It is on the drug's current label, and our own fact-check log already had it (row 16.40); the script left it out. The transcript keeps what was said on air.
+
 ## Cold open
 **Narrator:** Should your health plan pay for weight-loss drugs? And if it does, for whom, and at what price?
 **Narrator:** If your coverage comes through your job, picture the open-enrollment email. Same drug. Same pen. But depending on who you work for, it says one of three things.
