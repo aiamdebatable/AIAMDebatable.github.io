@@ -20,6 +20,8 @@ title, date, URL._
 - Congressional Record, House — debate on H.R. 8730, H6670-H6679 — 2026-12-09 — https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6670.htm [primary] — B9, B17, B18, B37
 - Congressional Record, Senate — the unanimous-consent request on H.R. 8730 and the objection, S6140-S6149 — 2026-12-10 — https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6140-3.htm [primary] — B9, B20, B21, B34
 - Senate Commerce Committee — S. Rept. 119-146 on S. 4429, with the Congressional Budget Office estimate — 2026-09-22 — https://www.govinfo.gov/content/pkg/CRPT-119srpt146/html/CRPT-119srpt146.htm [primary] — B9, B16, B23, B26
+- Associated Press, via KSAT — report that the President signed the bill on December 30 — 2026-12-31 — https://www.ksat.com/business/2026/12/31/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-us-automakers/ [secondary-verified] — J6
+- Reuters, as carried by The Annapurna Express — report of the signing, citing a White House official — https://theannapurnaexpress.com/story/70096/ [secondary-verified] — J6
 - GPO — S. 4429, Introduced in Senate — 2026-04-29 — https://www.govinfo.gov/content/pkg/BILLS-119s4429is/html/BILLS-119s4429is.htm [primary] — B15
 - GPO — S. 4429, Reported in Senate — 2026-09-22 — https://www.govinfo.gov/content/pkg/BILLS-119s4429rs/html/BILLS-119s4429rs.htm [primary] — B16
 - congress.gov — S. 4429 actions and cosponsors (read via api.congress.gov, pulled 2026-12-13; full address not recorded by the hand pass) [primary] — B23, B25

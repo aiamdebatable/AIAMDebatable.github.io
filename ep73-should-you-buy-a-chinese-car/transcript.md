@@ -2,6 +2,8 @@
 
 _The verbatim spoken track of the new-style cut, in running order. Built from that cut's own script; the headings are authored, the dialogue is what is said._
 
+> **Note (2027-01-02).** The video was made before the signing. It says that as of December 21 we'd found no record of one. The President signed the bill on December 30, 2026, after this episode came out, according to Bloomberg and Reuters.
+
 ## Cold open: the cheap Chinese car she can't buy, and the Buick made in China she drives home
 **Narrator:** She wants this one. She can't buy it here.
 **Narrator:** So she'll drive home in her Buick.
